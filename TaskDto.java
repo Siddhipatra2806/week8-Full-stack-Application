@@ -1,0 +1,15 @@
+package com.taskmanager.dto;
+
+import lombok.Data;
+import java.time.LocalDateTime;
+
+@Data
+public class TaskDto {
+    private Long id;
+    private String title;
+    private String description;
+    private String status;
+    private String priority;
+    private LocalDateTime dueDate;
+    private Long assigneeId;
+}
